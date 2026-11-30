@@ -93,4 +93,43 @@ class Builder implements Responsable
     {
         return $this->respond();
     }
+
+    /**
+     * Set multiple response properties at once using named arguments.
+     *
+     * @param  int|null  $status
+     * @param  string|null  $message
+     * @param  array<array-key, mixed>|null  $data
+     * @param  array<array-key, mixed>|null  $meta
+     * @param  array<string, string>|null  $headers
+     */
+    public function with(
+        ?int $status = null,
+        ?string $message = null,
+        ?array $data = null,
+        ?array $meta = null,
+        ?array $headers = null,
+    ): self {
+        if ($status !== null) {
+            $this->body->setStatus($status);
+        }
+
+        if ($message !== null) {
+            $this->body->addMessage($message);
+        }
+
+        if ($data !== null) {
+            $this->body->setData($data);
+        }
+
+        if ($meta !== null) {
+            $this->body->setMeta($meta);
+        }
+
+        if ($headers !== null) {
+            $this->headers = array_filter($headers);
+        }
+
+        return $this;
+    }
 }

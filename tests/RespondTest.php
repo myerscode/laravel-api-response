@@ -21,6 +21,13 @@ final class RespondTest extends TestCase
         $this->assertInstanceOf(JsonResponse::class, api()->toResponse(new Request()));
     }
 
+    public function testRespondHelperMakesFreshBuilder(): void
+    {
+        $this->assertInstanceOf(Builder::class, respond());
+        $this->assertNotSame(respond(), respond());
+        $this->assertEquals(respond()->body()->toArray(), api()->body()->toArray());
+    }
+
 
 
 }
