@@ -3,9 +3,6 @@
   <img alt="laravel-api-response" src="art/laravel-api-response-banner-light.png">
 </picture>
 
-# Laravel API Response
-> A fluent helper to provide consistently shaped API responses in Laravel
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/laravel-api-response/v/stable)](https://packagist.org/packages/myerscode/laravel-api-response)
 [![Total Downloads](https://poser.pugx.org/myerscode/laravel-api-response/downloads)](https://packagist.org/packages/myerscode/laravel-api-response)
 [![PHP Version Require](http://poser.pugx.org/myerscode/laravel-api-response/require/php)](https://packagist.org/packages/myerscode/laravel-api-response)
