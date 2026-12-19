@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/laravel-api-response-banner-dark.png">
+  <img alt="laravel-api-response" src="art/laravel-api-response-banner-light.png">
+</picture>
+
 # Laravel API Response
 > A fluent helper to provide consistently shaped API responses in Laravel
 
