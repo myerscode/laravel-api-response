@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.1.0] - 2026-12-25
+### New Features
+- [`fedf7d4`](https://github.com/myerscode/laravel-api-response/commit/fedf7d49cab193356cea04e23dae7b6759c47f3f) - add with() and respond(), add docs site *(PR [#11](https://github.com/myerscode/laravel-api-response/pull/11) by [@oniice](https://github.com/oniice))*
+
+### Bug Fixes
+- [`48a334a`](https://github.com/myerscode/laravel-api-response/commit/48a334abc5a7e61fb0e7be5d99b8bffbc254c9a0) - **ci**: run dependabot auto-merge on pull_request *(PR [#12](https://github.com/myerscode/laravel-api-response/pull/12) by [@oniice](https://github.com/oniice))*
+
+
 ## [13.0.1] - 2026-10-31
 ### New Features
 - [`dfa73c3`](https://github.com/myerscode/laravel-api-response/commit/dfa73c365629113fbea05db0ad745d1ea87c1d0c) - **ci**: add shared dependabot auto-merge *(PR [#5](https://github.com/myerscode/laravel-api-response/pull/5) by [@oniice](https://github.com/oniice))*
@@ -73,3 +81,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - [`cd6933d`](https://github.com/myerscode/laravel-api-response/commit/cd6933dd348124ddb5d80be02e0b80626ad6c8c9) created package
 [13.0.0]: https://github.com/myerscode/laravel-api-response/compare/11.0.0...13.0.0
 [13.0.1]: https://github.com/myerscode/laravel-api-response/compare/13.0.0...13.0.1
+[13.1.0]: https://github.com/myerscode/laravel-api-response/compare/13.0.1...13.1.0
